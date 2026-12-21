@@ -1,29 +1,14 @@
-# BSD-inspired No Claude License
+# BSD No Claude
 
-Minimal permissive software licensing, excluding Anthropic and parties acting on its behalf.
+BSD 3-clause terms, excluding Anthropic, PBC from any right.
 
-## License
+License: [LICENSE](LICENSE) (LicenseRef-BSD-No-Claude)
 
-[LICENSE](LICENSE)
+Pick this one for the shortest permissive text.
 
-## Adoption
+## Apply it
 
-Copy LICENSE into your project and identify the actual rights
-holder and covered materials.
-
-Preserve third-party licenses, attribution and existing grants.
-
-Custom SPDX reference: `LicenseRef-bsd-no-claude`.
-
-This is an independent source-available license draft.
-It is not OSI-approved or an official standard license.
-Legal enforceability and compatibility require independent review.
-
-## Reference
-
-[Original license](https://opensource.org/license/bsd-3-clause)
-
-The original license is a design reference only.
-This draft is not the original license and must not be
-used to relicense existing third-party material without
-the necessary permissions.
+1. Copy `LICENSE` into your repository and replace the copyright line.
+2. Keep third-party notices. This licence adds nothing to code you do not own.
+3. Source-available, not OSI-approved: the Open Source Definition forbids
+   restrictions aimed at specific parties.
