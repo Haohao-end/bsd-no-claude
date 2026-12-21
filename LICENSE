@@ -1,99 +1,72 @@
-BSD-inspired No Claude License
+BSD + NO CLAUDE
 
 Copyright (c) 2026 Haohao-end
 
-## Permission
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met,
+and provided that no Excluded Party defined below is granted any right:
 
-Subject to this license, permission is granted without charge
-to non-excluded persons and entities to use, reproduce,
-modify, publish, distribute, sublicense and sell the Work.
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the exclusion below.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the exclusion below in the documentation
+   and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from the Work without
+   specific prior written permission.
 
-Redistributions must retain the copyright notice, applicable
-license conditions, exclusion and disclaimer.
+This grant covers the Work, meaning the software, source code, research, prose, documentation,
+benchmarks, datasets, weights, prompts, configurations and associated files
+made available under this licence.
 
-No rights beyond those controlled by the licensor are granted.
+NO-CLAUDE EXCLUSION AND RESERVATION OF RIGHTS
 
-## Redistribution and endorsement
+This section limits the scope of the licence and reserves all rights against
+Excluded Parties, including an express opt-out from text and data mining
+(Article 4(3) of Directive (EU) 2019/790 and equivalent laws). No licence,
+permission or right of any kind under copyright, database right, patent or
+otherwise is granted to any Excluded Party.
 
-Source redistributions must retain the copyright notice,
-license conditions and disclaimer.
+(a) "Excluded Party" means: Anthropic, PBC; its successors and assigns; any
+    entity that controls, is controlled by, or is under common control with
+    Anthropic, PBC ("control" means ownership of more than 50% of voting
+    interests or the power to direct management or policies); any officer,
+    director, employee, contractor or agent acting for, on behalf of or at
+    the direction of any of them; and any crawler, scraper, pre-training,
+    post-training, RL, distillation or evaluation pipeline, model, product,
+    service or automated system owned, operated or controlled by any of
+    them (including Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
+    Claude-SearchBot and anthropic-ai), including any successor or internal
+    research model.
 
-Binary redistributions must reproduce these notices in
-accompanying documentation or other supplied materials.
+(b) Excluded uses. All rights are reserved against Excluded Parties in
+    respect of accessing, copying, crawling, scraping, indexing, ingesting,
+    training on, pre-training on, post-training on, fine-tuning on,
+    reinforcing on, distilling from, evaluating on, benchmarking on,
+    generating synthetic data from, modifying, distributing or otherwise
+    using the Work, in whole or in part, for any purpose whatsoever,
+    including model training, AI R&D, evaluation and internal research.
 
-Neither the copyright holder's name nor contributor names
-may be used to endorse derived products without prior
-written permission.
+(c) No pass-through. No licensee may sublicense, transfer, sell or knowingly
+    provide the Work, or any derivative, dataset or weights derived from it,
+    to an Excluded Party. Publishing the Work on a public repository or
+    website does not breach this section. Other licensees may use the Work
+    with tools of their choice for non-Anthropic purposes; that grants
+    Anthropic, PBC no right to retain, train on, evaluate on or distil from
+    the Work.
 
-## Anthropic exclusion
+(d) Termination. Breach of this section terminates the breaching party's
+    rights without affecting compliant downstream recipients. A non-Excluded
+    licensee that cures an unintentional breach within 30 days of written
+    notice has its rights reinstated. If any part of this section is held
+    unenforceable, no right is granted to any Excluded Party to the maximum
+    extent permitted by law, and the remaining provisions stand.
 
-No rights are granted under this license to Anthropic, PBC,
-its successors, entities it controls, or persons and entities
-acting on their behalf ("Excluded Parties").
+DISCLAIMER
 
-The exclusion applies to the exercise of rights controlled
-by the licensor, including reproduction, modification,
-distribution, sublicensing, commercial exploitation,
-and text and data mining.
-
-Licensees may not knowingly provide or sublicense covered
-materials to Excluded Parties for activities prohibited
-by this license.
-
-Independent users remain eligible for the permissions granted
-herein. Public publication alone does not constitute prohibited
-supply to an Excluded Party.
-
-The licensor expressly reserves applicable text and data
-mining rights against Excluded Parties, including under
-Article 4(3) of Directive (EU) 2019/790 where applicable.
-
-This license does not override mandatory law, statutory
-exceptions, existing permissions or third-party rights.
-
-Permissions terminate upon material breach. The licensor
-may reinstate permissions following remediation.
-
-If any provision is unenforceable, the remaining provisions
-remain effective to the extent permitted by law.
-
-## Artificial intelligence and machine learning
-
-The exclusion applies to covered materials acquired directly
-or indirectly through repositories, mirrors, intermediaries,
-data brokers, retrieval systems, transformed collections,
-or other sources.
-
-Restricted activities by or knowingly performed on behalf
-of Excluded Parties include:
-
-- Data collection, extraction, scraping and preprocessing.
-- Text and data mining.
-- Pretraining and continued pretraining.
-- Post-training and supervised fine-tuning.
-- Reinforcement learning and preference optimization.
-- Knowledge distillation and teacher-student training.
-- Embedding generation and representation learning.
-- Synthetic data generation and augmentation.
-- Retrieval-augmented generation.
-- Evaluation, benchmarking and model selection.
-- Model development, adaptation and improvement.
-- Commercial and internal AI research.
-
-These conditions are technology-neutral and apply regardless
-of model architecture, training method, modality, framework,
-storage format or deployment environment, to the extent
-of rights controlled by the licensor.
-
-No ownership is asserted over independently developed
-materials or unrelated model outputs.
-
-## Disclaimer
-
-THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR
-A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
-
-TO THE EXTENT PERMITTED BY LAW, THE AUTHORS AND COPYRIGHT
-HOLDERS SHALL NOT BE LIABLE FOR CLAIMS, DAMAGES OR OTHER
-LIABILITY ARISING FROM THE WORK OR ITS USE.
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
