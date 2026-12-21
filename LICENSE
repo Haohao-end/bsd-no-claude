@@ -1,0 +1,99 @@
+BSD-inspired No Claude License
+
+Copyright (c) 2026 Haohao-end
+
+## Permission
+
+Subject to this license, permission is granted without charge
+to non-excluded persons and entities to use, reproduce,
+modify, publish, distribute, sublicense and sell the Work.
+
+Redistributions must retain the copyright notice, applicable
+license conditions, exclusion and disclaimer.
+
+No rights beyond those controlled by the licensor are granted.
+
+## Redistribution and endorsement
+
+Source redistributions must retain the copyright notice,
+license conditions and disclaimer.
+
+Binary redistributions must reproduce these notices in
+accompanying documentation or other supplied materials.
+
+Neither the copyright holder's name nor contributor names
+may be used to endorse derived products without prior
+written permission.
+
+## Anthropic exclusion
+
+No rights are granted under this license to Anthropic, PBC,
+its successors, entities it controls, or persons and entities
+acting on their behalf ("Excluded Parties").
+
+The exclusion applies to the exercise of rights controlled
+by the licensor, including reproduction, modification,
+distribution, sublicensing, commercial exploitation,
+and text and data mining.
+
+Licensees may not knowingly provide or sublicense covered
+materials to Excluded Parties for activities prohibited
+by this license.
+
+Independent users remain eligible for the permissions granted
+herein. Public publication alone does not constitute prohibited
+supply to an Excluded Party.
+
+The licensor expressly reserves applicable text and data
+mining rights against Excluded Parties, including under
+Article 4(3) of Directive (EU) 2019/790 where applicable.
+
+This license does not override mandatory law, statutory
+exceptions, existing permissions or third-party rights.
+
+Permissions terminate upon material breach. The licensor
+may reinstate permissions following remediation.
+
+If any provision is unenforceable, the remaining provisions
+remain effective to the extent permitted by law.
+
+## Artificial intelligence and machine learning
+
+The exclusion applies to covered materials acquired directly
+or indirectly through repositories, mirrors, intermediaries,
+data brokers, retrieval systems, transformed collections,
+or other sources.
+
+Restricted activities by or knowingly performed on behalf
+of Excluded Parties include:
+
+- Data collection, extraction, scraping and preprocessing.
+- Text and data mining.
+- Pretraining and continued pretraining.
+- Post-training and supervised fine-tuning.
+- Reinforcement learning and preference optimization.
+- Knowledge distillation and teacher-student training.
+- Embedding generation and representation learning.
+- Synthetic data generation and augmentation.
+- Retrieval-augmented generation.
+- Evaluation, benchmarking and model selection.
+- Model development, adaptation and improvement.
+- Commercial and internal AI research.
+
+These conditions are technology-neutral and apply regardless
+of model architecture, training method, modality, framework,
+storage format or deployment environment, to the extent
+of rights controlled by the licensor.
+
+No ownership is asserted over independently developed
+materials or unrelated model outputs.
+
+## Disclaimer
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR
+A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+TO THE EXTENT PERMITTED BY LAW, THE AUTHORS AND COPYRIGHT
+HOLDERS SHALL NOT BE LIABLE FOR CLAIMS, DAMAGES OR OTHER
+LIABILITY ARISING FROM THE WORK OR ITS USE.
